@@ -1,5 +1,9 @@
 # AliLoginCompat（实验版）
 
+<!-- readmeter:views -->
+![README](https://github.com/LIghtJUNction/gh-readmeter/releases/download/portfolio-readmeters/repo-1457035416.gif)![README views (estimated)](https://img.shields.io/badge/dynamic/json?url=https%3A%2F%2Fapi.github.com%2Frepos%2FLIghtJUNction%2Fgh-readmeter%2Freleases%2Fassets%2F872088102&query=%24.download_count&label=README%20%E6%9F%A5%E7%9C%8B%E6%AC%A1%E6%95%B0%EF%BC%88%E4%BC%B0%E7%AE%97%EF%BC%89&style=flat-square&labelColor=24292f&color=087f70)
+<!-- /readmeter:views -->
+
 一个 LSPosed / Vector 模块：将淘宝明确拒绝访问的全屏页面收起为可关闭的小悬浮球，并提供匹配版本安全库的候选 WUA 状态改写实验。
 
 **当前是兼容性实验，尚未证明能够解决自动退登。** 这七个字节的完整语义仍未知，全部置零不等于已获得正常设备的状态。服务器仍可能拒绝请求。模块保留客户端退登逻辑，不修改账号、设备标识或服务器凭证。
